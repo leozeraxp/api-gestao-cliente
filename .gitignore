@@ -1,0 +1,95 @@
+# =========================
+# Maven
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.properties
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# =========================
+# Eclipse
+# =========================
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# NetBeans
+# =========================
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# =========================
+# Build
+# =========================
+build/
+.gradle/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Java
+# =========================
+*.class
+hs_err_pid*
+replay_pid*
+
+# =========================
+# Environment
+# =========================
+.env
+.env.*
+*.local
+
+# =========================
+# Coverage
+# =========================
+coverage/
+jacoco.exec
+
+# =========================
+# Generated Reports
+# =========================
+surefire-reports/
+failsafe-reports/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.swp
+*.bak
+/.mvn/
+/.idea/
